@@ -115,19 +115,15 @@ An image classification project exploring the identification of AI-generated and
 
 ---
 
-## 📊 GitHub Statistics
+
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=mbtharun&show_icons=true&theme=github_dark&hide_border=true" />
-
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mbtharun&layout=compact&theme=github_dark&hide_border=true" />
 
-<br/>
-
-<img width="65%" src="https://streak-stats.demolab.com?user=mbtharun&theme=github-dark-blue&hide_border=true" />
-
 </div>
+
 
 ---
 
