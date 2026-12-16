@@ -133,7 +133,7 @@ I'm open to opportunities in Software Development, Backend Engineering, Python D
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tharun_M_B-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/m-b-tharun-972872255/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tharun_M_B-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mb-tharun)
 [![GitHub](https://img.shields.io/badge/GitHub-mbtharun-181717?style=for-the-badge&logo=github)](https://github.com/mbtharun)
 
 **Thanks for visiting my profile! ⭐**
